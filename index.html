@@ -1,228 +1,337 @@
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
-        <link rel="stylesheet" href="folhas de estilos/style.css">
-    </head>
-    <body>
-        <a href="inicio.html"><button  onclick="history.back()">←</button ></a>
-    
-    </html>
-    
-    
-    <h1>Nossos Cachorros</h1>
-
-    
-   <div  class="grade-pets">
-
- 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS Patinhas - Adoção</title>
+    <style>
         
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/pngtree-golden-retriever-dog-pictures-png-image_15147078.png" alt="">
-           <a href="perfil.html"> <h3>Thor</h3></a>
-            <p>Thor é um cachorro carinhoso e brincalhão. Ele adora correr, brincar com bolinhas e receber carinho na barriga.</p>
-            <div class="porte">
-            <h2>Raça: 
-                Golden retriever, idade: 3 meses</h2>
-                <h2>Porte 
-            Estimado</h2>
-            <ul>
-                <li>30 a 34kg</li>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #86a89c;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .menu-topo {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-texto {
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            width: 80px;
+            line-height: 1.2;
+        }
+
+        .divisor {
+            width: 2px;
+            height: 40px;
+            background-color: white;
+        }
+
+        .icone-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .barra {
+            width: 30px;
+            height: 4px;
+            background-color: white;
+            border-radius: 2px;
+        }
+
+        .links-centro {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        .links-centro a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-cadastro {
+            background-color: #fff1eb;
+            color: #bd4a3c;
+            border: 2px solid #bd4a3c;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .conteudo-principal {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 40px;
+            width: 100%;
+        }
+
+        .carrossel-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            position: relative;
+        }
+
+        .seta {
+            background: none;
+            border: none;
+            color: #bc937a;
+            font-size: 50px;
+            cursor: pointer;
+            padding: 10px;
+        }
+
+        .caixa-foto {
+            width: 500px;
+            height: 330px;
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+        }
+
+        .caixa-foto img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            max-width: 100%;
+            height: auto; 
+        }
+
+        .info-pet {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background-color: rgba(0, 0, 0, 0.3); 
+            color: white;
+            padding: 15px 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px); 
+        }
+
+        .info-pet h2 {
+            font-size: 18px;
+            font-weight: normal;
+            margin-bottom: 3px;
+        }
+
+        .info-pet p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        
+        .indicadores {
+            display: flex;
+            gap: 8px;
+            position: absolute;
+            bottom: 20px;
+            right: 40px;
+        }
+
+        .bolinha {
+            width: 10px;
+            height: 10px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+        }
+
+        .bolinha.ativa {
+            background-color: white; 
+        }
+
+        
+        .btn-adotar {
+            background-color: #fff1eb;
+            color: #bd4a3c;
+            border: none;
+            padding: 12px 45px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        
+    </style>
+</head>
+<body>
+
+
+    <nav class="menu-topo">
+        
+        
+        <div class="logo-area">
+            <div class="logo-texto">SOS PATINHAS</div>
+            <div class="divisor"></div>
+            <div class="icone-menu">
+                <div class="barra"></div>
+                <div class="barra"></div>
+                <div class="barra"></div>
+            </div>
+        </div>
+
+        
+        <ul class="links-centro">
+            <li><a href="#">Início</a></li>
+            <li><a href="cachorro.html">Cachorros</a></li>
+            <li><a href="#">Gatos</a></li>
+            <li><a href="ajuda.html">Como ajudar?</a></li>
+        </ul>
+
+       
+        <button class="btn-cadastro">cadastrar/entrar</button>
+
+    </nav>
+
+   
+    <main class="conteudo-principal">
+        
+        <div class="carrossel-container">
+            <button class="seta">&#9664;</button>
+            <div class="caixa-foto">
                 
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas com quintal ou apartamentos grande com rotina de passeios. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$250,00 a 350,00 mensais. </li>
-            </ul>
+                <img class="cachorro" src="folhas de estilos/img/WhatsApp Image 2026-06-02 at 20.20.58.jpeg" alt="Galdo Italiano">
+                <div class="info-pet">
+                    <h2>Galdo italiano</h2>
+                    <p>filhote</p>
+                    <p>cinza</p>
+                </div>
+                <div class="indicadores">
+                    <div class="bolinha ativa"></div>
+                    <div class="bolinha"></div>
+                    <div class="bolinha"></div>
+                </div>
             </div>
+            <button class="seta">&#9654;</button>
         </div>
+        <a href="cadastro.html"><button class="btn-adotar">adotar</button></a>
 
-        
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/images.jpg" alt="Foto da Mel">
-            <h3>Mel</h3>
-            <p>Mel é uma cachorrinha doce, calma e companheira. Ela gosta de ficar perto das pessoas e adora momentos de carinho.</p>
-            <div class="porte">
-             <h2>Raça: Beagle, idade: 2 meses</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>Médio(9 a 11kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas ou apartamentos pequenos. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$200,00 a 280,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-      
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/Racas-de-cachorro-Labrador-1024x1024.jpg" alt="Foto da Luna">
-            <h3>Luna</h3>
-            <p>Luna é enérgica, esperta e adora aprender truques novos. Perfeita para quem ama passeios ao ar livre.</p>
-            <div class="porte">
-            <h2>Raça: Labrador Retriever, idade: 4 meses</h2>
-            <h2>Porte Estimado</h2>
-            <ul>
-                <li>Médio(25 a 32kg) </li>
-            <ul>
-                <li>R$250,00 a R$450,00 mensais </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas espaçosas ou quintais grandes </li>
-            </ul>
-            <h2>Custo de ração</h2>
-            <ul>
-                <li>R$250,00 a R$450,00 mensais </li>
-            </ul>
-            </div>
-            
-        </div>
-
-        
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/cachorro-caramelo-Petlove.jpg" alt="Foto do Bob">
-            <h3>Bob</h3>
-            <p>Bob é extremamente dócil e se dá muito bem com crianças. Adora tirar sonecas à tarde e passear nos finais de semana.</p>
-            <div class="porte">
-            <h2>Raça: SRD-Vira Lata, idade: 1 ano</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>Médio(12 a 18kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas ,apartamentos medio e quintal. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$80,00 a 120,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-        
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/29-cachorro-pequeno-Shih-tzu.jpg" alt="Foto do Pipoca">
-            <h3>Pipoca</h3>
-            <p>Pipoca faz jus ao nome: pula de alegria sempre que vê alguém! É ativo, brincalhão e muito expressivo.</p>
-            <div class="porte">
-                <h2>Raça: Shih Tzu, idade: 2 meses</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>(4,5 a 7,5kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas ,apartamentos pequenos e ambientes compactos. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$80,00 a 105,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-        
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/497f54ab6cc00c02be6649d2ce7882da.jpg" alt="Foto da Mega">
-            <h3>Mega</h3>
-            <p>Mega é um cão jovem e curiosa. Gosta de explorar novos cheiros, fazer caminhadas longas e é muito protetora.</p>
-            <div class="porte">
-                   <h2>Raça: Golden Retriever., idade: 4 meses</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>(30 a 34kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas espaçosas com quintais grandes. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$130,00 a 190,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-       
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/filhote-de-cachorro_1.jpg.avif" alt="Foto da Amora">
-            <h3>Amora</h3>
-            <p>Amora é tímida no começo, mas se transforma em um grude quando confia em você. Muito silenciosa e educada.</p>
-            <div class="porte">
-             <h2>Raça: Border Collie, idade: 2 meses</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>(14 a 20kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas com quintais espaçosos. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$90,00 a 140,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-       
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/01-domesticated-dog.jpg" alt="Foto do Max">
-            <h3>Max</h3>
-            <p>Max é um companheiro leal e focado. Ele aprende comandos muito rápido e está sempre pronto para te acompanhar.</p>
-            <div class="porte">
-            <h2>Raça: Shih Tzu, idade: 3 meses</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>(4,5 a 7,5kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Casas ou apartamentos pequenos. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$80,00 a 105,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-       
-        <div class="cartao-pet">
-            <img src="folhas de estilos/img/cao-preto-bonito-flat-coated-retriever-com-uma-expressao-facial-humilde_181624-7076.avif" alt="Foto da Cacau">
-            <h3>Cacau</h3>
-            <p>Cacau é alegre, Sociável com outros cães e muito carinhosa. Ama ganhar petiscos e aprender brincadeiras novas.</p>
-            <div class="porte">
-            <h2>Raça: Poodle, idade: 2 meses</h2>
-             <h2>Porte Estimado</h2>
-            <ul>
-                <li>(2,5 a 4,5kg) </li>
-            </ul>
-            <h2>Espaço ideal</h2>
-            <ul>
-                <li>Apartamentos e casas de qualquer tamanho. </li>
-            </ul>
-            <h2>Custo médio com ração(Mensal)</h2>
-            <ul>
-                <li>R$50,00 a 80,00 mensais. </li>
-            </ul>
-            </div>
-        </div>
-
-    </div>
+    </main>
 
 </body>
 </html>
+
+
+
+
+
+<div class="secao-conscientizacao">
+    <style>
+        .secao-conscientizacao {
+            background-color: #f9f9f9;
+            color: #333;
+            font-family: sans-serif;
+            padding: 30px 20px;
+            border-top: 4px solid #d9534f;
+            margin-top: 40px;
+        }
+
+        .secao-conscientizacao h2 {
+            color: #c9302c;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .secao-conscientizacao h3 {
+            color: #444;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .secao-conscientizacao p {
+            font-size: 15px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .secao-conscientizacao ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        .secao-conscientizacao li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .box-alerta {
+            background-color: #f2dede;
+            border-left: 5px solid #d9534f;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .btn-denuncia {
+            display: block;
+            background-color: #d9534f;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            padding: 12px;
+            font-weight: bold;
+            border-radius: 4px;
+            max-width: 300px;
+            margin: 15px auto 0 auto;
+        }
+    </style>
+
+    <h2>Importante: Conscientização e Proteção</h2>
+    
+    <p>Além de promover a adoção responsável, nosso site apoia o combate aos maus-tratos. Abandonar ou maltratar animais é crime.</p>
+
+    <h3>O que são maus-tratos?</h3>
+    <ul>
+        <li><strong>Abandono</strong> em vias públicas ou trancado sem assistência.</li>
+        <li><strong>Privação</strong> de água limpa, alimentação e abrigo do sol/chuva.</li>
+        <li><strong>Agressão física</strong>, mutilação ou mantê-lo preso em corrente curta.</li>
+        <li><strong>Negar assistência médica</strong> quando o animal está doente ou ferido.</li>
+    </ul>
+
+    <div class="box-alerta">
+        <p><strong>Lei 14.064/2020:</strong> A pena para quem maltrata cães e gatos é de <strong>2 a 5 anos de reclusão</strong>, multa e proibição da guarda.</p>
+    </div>
+
+    <h3>Presenciou alguma crueldade? Denuncie!</h3>
+    <p>Não tenha medo. Junte fotos ou vídeos se for seguro, anote o endereço correto e acione as autoridades imediatamente.</p>
+    
+    <a href="tel:190" class="btn-denuncia">Ligar para a Polícia (190)</a>
+    <p style="text-align: center; font-size: 13px; margin-top: 10px; color: #666;">Você também pode ligar para o Disque Denúncia pelo número 181.</p>
+</div>

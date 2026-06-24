@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="folhas de estilos/cadastro.css">
+</head>
+
+<body>
+    <div class="caixa">
+
+        <h1>
+
+            Questionário De Adoção
+
+        </h1>
+
+
+        <div class="dados">
+            <h2>Dados Pessoais</h2>
+
+            <form action="#">
+
+            <div class="form-group">
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite Seu Nome" required>
+            </div>
+            </form>
+
+
+            <div>
+                <form action="#">
+                <div class="form-group">
+                <label for="contato">Contato:</label>
+                <input type="tel" id="contato" name="Contato" placeholder="(00) 0000-0000" required>
+            </div>
+            </form>
+
+            <div>
+                <form action="#">
+                <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" placeholder="exemplo@email.com" required>
+            </div>
+            </form>
+
+            <div>
+                <form action="#">
+                <div class="form-group">
+                <label for="data de nascismento">Data de nascimento:</label>
+                <input type="text" id="data de nascimento" name="data de nascimento"placeholder="00/00/0000" required>
+            </div>
+            </form>
+
+            <div>
+
+                <form action="#">
+                <div class="form-group">
+                <label for="cep">CEP:</label>
+                <input type="text" id="cep" name="cep" placeholder="00000-000" required>
+            </div>
+            </form>
+
+            <div>
+
+                <form action="#">
+                <div class="form-group">
+                <label for="bairro">Bairro:</label>
+                <input type="text" id="bairro" name="bairro" placeholder="Digite Seu Bairro" required>
+            </div>
+            </form>
+
+            <div>
+                <form action="#">
+                <div class="form-group">
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00"
+                required>
+            </div>
+            </form>
+
+            </form>
+
+        <div>
+
+            <form action="#">
+                <div class="form-group">
+                <label for="profissão">Profissão</label>
+                <input type="text" id="profissão" name="profissão"
+                 placeholder="Digite a sua Profissão" required>
+            </div>
+            </form>
+        </div>
+
+       <div class="composicao">
+
+    <h2 class="topicos">Composição Familiar e Rotina</h2>
+
+    <form class="formulario_2">
+        <strong><p class="texto">Quantas pessoas moram na residência?</p></strong>
+        <input class="rotina" type="number" name="pessoas" required>
+
+      <br><br>
+
+        <strong><p>Todos estão de acordo com a adoção?</p></strong>
+        
+        <div class="grupo-ado">
+            <label class="opcao-radio">
+            <input type="radio" name="acordo" value="Sim">
+            <span>Sim</span>
+        </label>
+
+        <label class="opcao-radio">
+            <input type="radio" name="acordo" value="Nao">
+            <span>Nao</span>
+        </label>
+        
+
+        <strong><p>Alguém na casa possui alergia a animais?</p></strong>
+            <label class="opcao-radio">
+                <input type="radio" name="alergia" value="Sim">
+                <span>Sim</span>
+            </label>
+            <label class="opcao-radio">
+                <input type="radio" name="alergia" value="Nao">
+                <span>Não</span>
+            </label>
+            
+        </div>
+    </form>
+
+</div>
+        <div class="imovel">
+            
+            <h2 class="topicos">Características do imóvel</h2>
+            <form class="formulario_3">
+                <strong><p>Tipo de moradia:</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="tipo_moradia" value="casa">
+                        <span>Casa</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="tipo_moradia" value="apartamento">
+                        <span>Apartamento</span>
+                    </label>
+
+                    
+                    <label class="opcao-radio">
+                        <input type="radio" name="tipo_moradia" value="Sitio/Chácara">
+                        <span>Sitio/Chácara</span>
+                    </label>
+                
+                   
+                </div>
+
+               <strong> <p>O imovel é?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="situacao_imovel" value="proprio">
+                        <span>Próprio</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="situacao_imovel" value="Alugado">
+                        <span>Alugado</span>
+                    </label>
+                </div>
+
+                <strong><p>O ambiente e totalmente telado ou murado?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="totalmente_telado" value="Telado">
+                        <span>Telado</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="totalmente_telado" value="Murado">
+                        <span>Murado</span>
+                    </label>
+                </div>
+            </form>
+        </div>
+
+        <div class="historico">
+            
+            <h2 class="topicos">Histórico com Animais de Estimação</h2>
+            <form class="formulario_4">
+                <strong><p>Possui outros animais atualmente?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="outros" value="Sim">
+                        <span>Sim</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="outros" value="Não">
+                        <span>Não</span>
+                    </label>
+
+                </div>
+
+                <strong><p>Eles estão castrados e vacinados?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="castrados_adotados" value="Sim">
+                        <span>Sim</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="castrados_adotados" value="Não">
+                        <span>Não</span>
+                    </label>
+                </div>
+               
+
+                <strong><p>Já teve animais que faleceram ou sumiram?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="aniamis" value="Sim">
+                        <span>Sim</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="aniamis" value="Não">
+                        <span>Não</span>
+                    </label>
+                </div>
+
+                <strong><p>Aceita receber visitas de acompanhamento pós-adoção?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="visitas" value="Sim">
+                        <span>Sim</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="visitas" value="Não">
+                        <span>Não</span>
+                    </label>
+                </div>
+            
+
+                <strong><p>Está ciente dos custos com ração e vacinas?</p></strong>
+                <div class="grupo-ado">
+                    <label class="opcao-radio">
+                        <input type="radio" name="ciente" value="Sim">
+                        <span>Sim</span>
+                    </label>
+
+                    <label class="opcao-radio">
+                        <input type="radio" name="ciente" value="Não">
+                        <span>Não</span>
+                    </label>
+                </div>
+            
+            </form>
+        </div>
+
+        <div class="expectativa">
+            
+
+            <h2 class="topicos">Expectativas e Cuidados</h2>
+            <form>
+                <div class="pergunta">
+                    <label for="expectativa"><strong>Porque vc decidiu adotar este animal?</strong></label>
+                    <textarea id="expectativa" name="expectativa"
+                        placeholder="Escreva sua resposta aqui:..."></textarea>
+                </div>
+
+                <div class="pergunta">
+                    <label for="expectativa"><strong>O que fará se o animal chorar ou roer móveis?</strong></label>
+                    <textarea id="expectativa" name="expectativa"
+                        placeholder="Escreva sua resposta aqui:..."></textarea>
+                </div>
+
+                <div class="pergunta">
+                <label for="expectativa"><strong>O que fará com o animal se você mudar de casa?</strong></label>
+                <textarea id="expectativa" name="expectativa" placeholder="Escreva sua resposta aqui:..."></textarea>
+                </div>
+                
+            </form>
+        </div>
+
+
+
+        
+        </form>
+
+
+        <br><br>
+        <div class="declaracao">
+            <div class="termo">
+                <h2>Termo de declaração</h2>
+
+                <p>Comprometo-me a garantir a segurança do felino adotado, mantendo-o exclusivamente em ambiente
+                    interno, sem acesso livre à rua, e assegurando que as janelas e rotas de fuga possuam telas de
+                    proteção adequadas. Também me responsabilizo por fornecer ração de qualidade, água limpa, caixas de
+                    areia higienizadas e todo o suporte veterinário necessário para o bem-estar e a saúde do animal,
+                    comprometendo-me a jamais abandoná-lo ou repassá-lo a terceiros sem aviso prévio.
+
+                </p>
+
+                <p>Declaro que todas as informaçoes acima são verdadeiras e estouciente de que a pmissão de dados pode
+                    resultar na negãção da adoção.</p>
+            </div>
+            <div class="assinatura">
+                <div class="campo-assinatura" style="flex: 2;">
+                    <div class="linha"></div>
+                    <div class="legenda">Assinatura</div>
+                </div>
+
+              <div class="campo_data">
+                <span>Data:</span>
+                <span class="espaco_linha"></span>
+                <span>/</span>
+                <span class="espaco_linha"></span>
+                <span>/2026</span>
+              </div>
+
+            </div>
+        </div>
+
+       <a href="inicio.html"> <button>Enviar Formulario</button></a>
+
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: #86a48c; 
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        a {
+            text-decoration: none;
+            
+        }
+
+        button {
+            background: transparent;
+            border: none;
+            font-size: 40px;
+            color: #ffff;
+        }
+
+        .grade-pets {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px; 
+            max-width: 1200px;
+            margin: 0 auto;
+           transform: scale(0.85);
+           transform-origin: top center;
+            
+        }
+        .cartao-pet {
+            background-color: #0b2e2a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            padding-bottom: 15px;
+        }
+        .cartao-pet img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background-color: #333;
+        }
+
+        
+        .cartao-pet h3 {
+            color: #a4c2a8;
+            font-size: 1.4rem;
+            margin: 15px 0 10px 0;
+        }
+
+        
+        .cartao-pet p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #d1e0d5;
+            padding: 0 15px;
+            margin: 0;
+        }
+   .porte{
+    padding: 18px 24px;
+    max-width: 550px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: 20px;
+    border-left: 4px solid #b9c1;
+    
+   }
+   .porte h2{
+    font-size: 15px;
+    font-weight: 700;
+    color:white;
+    margin: 14px 0 4px 0;
+   }
+   .porte p{
+    font-size: 13px;
+    color: #4b5563;
+    line-height: 1.5;
+    margin: 0 0 14px 0;
+   }

@@ -1,0 +1,222 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    
+}
+
+p {
+    color: #0b2e2a;
+}
+
+.texto {
+    margin-bottom: 20px;
+}
+
+body{
+    background-color: #86a89c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.topicos{
+    display: flex;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px
+}
+
+.pergunta{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+}
+
+
+.dados{ 
+    grid-area: pessoais; 
+}
+
+.composicao{
+    grid-area: familiar;
+}
+
+
+
+.imovel{ 
+    grid-area: imovel; 
+}
+
+.historico{ 
+    grid-area: historico; 
+}
+
+.expectativas{ 
+    grid-area: expectativas;
+    
+}
+
+
+textarea {
+    width: 100%;
+    max-width: 600px;
+    height: 120px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 8px solid #7b9986; 
+    border-radius: 8px; /* Cantos arredondados */
+    color: #333333;
+    resize: none;
+    outline: none; /* Remove aquela linha preta ou azul nativa ao clicar */
+    
+   
+}
+
+.pegunta{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+textarea{
+    margin-top: 8px;
+    width: 400px;
+    height: 80px;
+}
+
+
+.declaracao{
+    grid-area: declaracao;
+    background-color: #eef2f7;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #0b2e2a; 
+    margin-top: 15px;
+    max-width: 800px;              
+    margin-left: auto;             
+    margin-right: auto;            
+}
+
+.declaracao h2{
+    text-align: center;            
+    margin-bottom: 20px;
+}
+
+.declaracao p{
+    text-align: center;          
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+
+.assinatura{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    width: 100%;
+
+    
+}
+.linha{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+button{
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 14px;
+    border: none;
+    border-radius: 24px;
+    background-color: #0b2e2a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 40px auto 10px auto; 
+
+}
+
+button:hover{
+    background-color: #134d46;
+    transform: scale(1.02); 
+}
+
+
+@media (max-width: 768px) {
+    .mae {
+        grid-template-columns: 1fr; 
+        grid-template-areas: 
+            "pessoais"
+            "familiar"
+            "imovel"
+            "historico"
+            "expectativa"
+            "declaracao";
+    }
+}
+
+.campo_data{
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: 6px;
+}
+
+.grupo-ado {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 30px ;
+    margin-bottom: 24px;
+   
+}
+
+.opcao-radio {
+    display: flex;
+    gap: 10px;
+    width: max-content;
+    flex-direction: row-reverse;
+}
+
+textarea {
+    width: 500px;
+    height: 100px;
+    resize: none; 
+    
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #7b9986;
+    border-radius: 12px;
+}

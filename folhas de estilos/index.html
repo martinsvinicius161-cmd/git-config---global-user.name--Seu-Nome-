@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS Patinhas - Adoção</title>
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #86a89c;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-topo {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-texto {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    width: 80px;
+    line-height: 1.2;
+}
+
+.divisor {
+    width: 2px;
+    height: 40px;
+    background-color: white;
+}
+
+.icone-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.barra {
+    width: 30px;
+    height: 4px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+.links-centro {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.links-centro a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-cadastro {
+    background-color: #fff1eb;
+    color: #bd4a3c;
+    border: 2px solid #bd4a3c;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.conteudo-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.carrossel-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+.seta {
+    background: none;
+    border: none;
+    color: #bc937a;
+    font-size: 50px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.caixa-foto {
+    width: 500px;
+    height: 330px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+}
+
+.caixa-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+}
+
+.info-pet {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+.info-pet h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 3px;
+}
+
+.info-pet p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.indicadores {
+    display: flex;
+    gap: 8px;
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+}
+
+.bolinha {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+}
+
+.bolinha.ativa {
+    background-color: white;
+}
+
+.btn-adotar {
+    background-color: #fff1eb;
+    color: #bd4a3c;
+    border: none;
+    padding: 12px 45px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.secao-conscientizacao {
+    background-color: #f9f9f9;
+    color: #333;
+    font-family: sans-serif;
+    padding: 30px 20px;
+    border-top: 4px solid #d9534f;
+    margin-top: 40px;
+}
+
+.secao-conscientizacao h2 {
+    color: #c9302c;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.secao-conscientizacao h3 {
+    color: #444;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.secao-conscientizacao p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.secao-conscientizacao ul {
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+.secao-conscientizacao li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.box-alerta {
+    background-color: #f2dede;
+    border-left: 5px solid #d9534f;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.btn-denuncia {
+    display: block;
+    background-color: #d9534f;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    max-width: 300px;
+    margin: 15px auto 0 auto;
+}
+    </style>
+</head>
+
+<body>
+
+<nav class="menu-topo">
+    <div class="logo-area">
+        <div class="logo-texto">SOS PATINHAS</div>
+        <div class="divisor"></div>
+
+        <div class="icone-menu">
+            <div class="barra"></div>
+            <div class="barra"></div>
+            <div class="barra"></div>
+        </div>
+    </div>
+
+    <ul class="links-centro">
+        <li><a href="#">Início</a></li>
+        <li><a href="cachorro.html">Cachorros</a></li>
+        <li><a href="#">Gatos</a></li>
+        <li><a href="ajuda.html">Como ajudar?</a></li>
+    </ul>
+
+    <button class="btn-cadastro">cadastrar/entrar</button>
+</nav>
+
+<main class="conteudo-principal">
+    <div class="carrossel-container">
+        <button class="seta">&#9664;</button>
+
+        <div class="caixa-foto">
+            <img class="cachorro" src="img/WhatsApp Image 2026-06-02 at 20.20.58.jpeg" alt="Galdo Italiano">
+
+            <div class="info-pet">
+                <h2>Galdo italiano</h2>
+                <p>filhote</p>
+                <p>cinza</p>
+            </div>
+
+            <div class="indicadores">
+                <div class="bolinha ativa"></div>
+                <div class="bolinha"></div>
+                <div class="bolinha"></div>
+            </div>
+        </div>
+
+        <button class="seta">&#9654;</button>
+    </div>
+
+    <a href="cadastro.html">
+        <button class="btn-adotar">adotar</button>
+    </a>
+</main>
+
+<div class="secao-conscientizacao">
+    <h2>Importante: Conscientização e Proteção</h2>
+
+    <p>Além de promover a adoção responsável, nosso site apoia o combate aos maus-tratos. Abandonar ou maltratar animais é crime.</p>
+
+    <h3>O que são maus-tratos?</h3>
+
+    <ul>
+        <li><strong>Abandono</strong> em vias públicas ou trancado sem assistência.</li>
+        <li><strong>Privação</strong> de água limpa, alimentação e abrigo do sol/chuva.</li>
+        <li><strong>Agressão física</strong>, mutilação ou mantê-lo preso em corrente curta.</li>
+        <li><strong>Negar assistência médica</strong> quando o animal está doente ou ferido.</li>
+    </ul>
+
+    <div class="box-alerta">
+        <p><strong>Lei 14.064/2020:</strong> A pena para quem maltrata cães e gatos é de <strong>2 a 5 anos de reclusão</strong>, multa e proibição da guarda.</p>
+    </div>
+
+    <h3>Presenciou alguma crueldade? Denuncie!</h3>
+
+    <p>Não tenha medo. Junte fotos ou vídeos se for seguro, anote o endereço correto e acione as autoridades imediatamente.</p>
+
+    <a href="tel:190" class="btn-denuncia">Ligar para a Polícia (190)</a>
+
+    <p>Você também pode ligar para o Disque Denúncia pelo número 181.</p>
+</div>
+
+</body>
+</html>
